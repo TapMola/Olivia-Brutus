@@ -42,7 +42,10 @@ img { display: block; max-width: 100%; height: auto; }
 .card-content { padding: 18px 26px 24px; }
 .brand { text-align: center; padding: 30px 26px 27px; }
 .brand h1 img { mix-blend-mode: multiply; }
-.brand h1 { margin: 0 auto; width: 272px; max-width: 100%; font-size: 24px; font-weight: 400; }
+.brand h1 { display: flex; align-items: center; gap: 12px; margin: 0 auto; width: 304px; max-width: 100%; font-size: 24px; font-weight: 400; }
+.brand-wordmark { display: block; flex: 1; min-width: 0; line-height: 0; }
+.brand-wordmark img { width: 100%; height: auto; }
+.brand .brand-anchor { width: 20px; height: 40px; flex: 0 0 20px; stroke-width: 1.1; }
 .brand p { margin: 12px 0 0; font-size: 12px; letter-spacing: .035em; color: var(--muted); }
 
 .contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
@@ -106,12 +109,12 @@ a { transition: background-color .18s ease, border-color .18s ease, color .18s e
   .business-card { max-width: none; }
   .card-content { padding: 18px 24px calc(24px + env(safe-area-inset-bottom)); }
   .brand { padding: 30px 24px 27px; }
-  .brand h1 { width: 266px; }
+  .brand h1 { width: 298px; }
 }
 
 @media (max-width: 340px) {
   .card-content { padding-right: 18px; padding-left: 18px; }
-  .brand h1 { width: 242px; }
+  .brand h1 { width: 274px; }
   .brand p { font-size: 11px; }
   .maps-button small { font-size: 9px; }
 }
