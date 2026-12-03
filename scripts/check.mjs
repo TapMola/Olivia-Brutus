@@ -2,7 +2,8 @@ import { readFileSync, existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 const html = readFileSync('index.html', 'utf8');
 const links = [...html.matchAll(/<a\b([^>]*)>/g)];
-assert.equal(links.length, 7, 'Deben existir siete acciones');
+assert.equal(links.length, 8, 'Deben existir siete acciones y la firma de marca');
+assert.equal(links.filter(([, attributes]) => attributes.includes('https://tapmola.github.io/TapMola/')).length, 1, 'La firma debe usar la URL pública absoluta de TapMola');
 for (const [, attributes] of links) {
   const href = attributes.match(/href="([^"]+)"/)?.[1];
   assert(href && href !== '#');

@@ -122,3 +122,10 @@ a { transition: background-color .18s ease, border-color .18s ease, color .18s e
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
 }
+
+.brand-signature { margin: 18px 0 0; text-align: center; font-size: 10.5px; line-height: 1.6; }
+.brand-signature a { color: var(--muted); }
+.brand-signature strong { color: var(--walnut); font-weight: 400; transition: color .18s ease; }
+@media (hover: hover) {
+  .brand-signature a:hover, .brand-signature a:hover strong { color: var(--accent); }
+}
